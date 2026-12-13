@@ -1,41 +1,54 @@
 .menu {
-  width: 18%;
- 
+  width: 100%;
+
   &__lista {
-    padding-left: 0.5rem;
+    padding: 0;
     margin: 0;
-    height: 276px;
     list-style: none;
     display: flex;
-    flex-direction: column;
-    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.25rem;
   }
- 
+
   &__item {
     display: flex;
     justify-content: flex-start;
     align-items: center;
- 
-    &:first-child {
-      a {
-        font-weight: 700;
-        color: #7b78e5;
-        font-family: "GandhiSansRegular";
-      }
+
+    &:first-child a {
+      font-weight: 700;
+      color: #7b78e5;
+      font-family: "GandhiSansRegular";
     }
   }
- 
+
   img {
     margin-right: 0.5rem;
     width: 25px;
     height: 25px;
     cursor: pointer;
   }
- 
+
   a {
     text-decoration: none;
-    font-size: 1.125rem;
+    font-size: 1rem;
     color: #d9d9d9;
-    font-family: "GandhiSansRegular"
+    font-family: "GandhiSansRegular";
+    white-space: nowrap;
+  }
+}
+
+@media (min-width: 768px) {
+  .menu {
+    width: 18%;
+    &__lista {
+      padding-left: 0.5rem;
+      height: 276px;
+      flex-direction: column;
+      flex-wrap: nowrap;
+      justify-content: space-around;
+      gap: 0;
+    }
+    a { font-size: 1.125rem; }
   }
 }
