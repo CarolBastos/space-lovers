@@ -1,8 +1,17 @@
 @import-normalize;
 @import "./variaveis";
 
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+}
+
 body {
   margin: 0;
+  padding-bottom: 76px;
   padding: 0;
   min-height: 100vh;
   background-image: linear-gradient($azul-escuro, $azul-claro);
